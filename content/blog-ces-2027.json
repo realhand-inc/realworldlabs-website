@@ -1,0 +1,34 @@
+{
+  "slug": "ces-2027",
+  "title": "Real deployment. Every layer.",
+  "category": "Events",
+  "author": "Realworld Labs",
+  "published": "2026-12-25",
+  "dateLabel": "December 25, 2026",
+  "excerpt": "RealWorld Labs is a Silicon Valley embodied intelligence infrastructure company. We build every layer needed to deploy AI and robotics in the real world.",
+  "hero": "/assets/blog/ces-2027/poster.png",
+  "heroAlt": "Realworld Labs at CES 2027, January 6–9, Las Vegas Convention Center, North Hall, Booth 11124. The QR code saves our contact details.",
+  "cardImage": "/assets/blog/ces-2027/booth.jpg",
+  "cardImageAlt": "Illustration of the Realworld Labs booth at CES 2027",
+  "shareImage": "/assets/blog/ces-2027/booth.jpg",
+  "shareTitle": "Meet us at\nCES 2027",
+  "shareSummary": "January 6–9 · Las Vegas\nNorth Hall · Booth 11124",
+  "event": {
+    "name": "CES 2027",
+    "dates": "January 6–9, 2027",
+    "venue": "Las Vegas Convention Center",
+    "city": "Las Vegas",
+    "location": "North Hall · Booth 11124",
+    "promotionEnds": "2027-01-10T00:00:00-08:00"
+  },
+  "relatedFiles": [
+    "/assets/blog/ces-2027/booth.jpg",
+    "/assets/blog/ces-2027/contours.svg",
+    "/assets/blog/ces-2027/event.css"
+  ],
+  "body": [
+    "RealWorld Labs is a Silicon Valley embodied intelligence infrastructure company. We build every layer needed to deploy AI and robotics in the real world.",
+    "Our product portfolio includes dexterous robotic hands with varying degrees of freedom, lightweight robotic arms, collaborative arms, humanoids, and wheeled quadruped robots. Tactile gloves and head-mounted devices capture data for robot learning. Our platform, RealStudio, covers the entire workflow, from robot control and data collection to post-training and production deployment.",
+    "This full-stack approach pairs industry-leading tactile sensing in our hands and gloves with an edge-native physical AI platform. The platform turns multimodal data into reusable robot skills. AI agents autonomously create, validate, and orchestrate these skills, which improve with every deployment. We are building an end-to-end supply chain and a clear path to \"Made in USA\" manufacturing."
+  ]
+}

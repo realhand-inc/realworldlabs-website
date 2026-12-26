@@ -1,11 +1,11 @@
 {
   "version": 1,
   "inputs": {
-    "scripts/build_site.py": "864f118080200bc862d6c79ee16606ea2592c935f4a31315db21c151cfe40910",
+    "scripts/build_site.py": "a0fa095be3829e24964f5b5686acc1b7e0100fb4886fe9f8606143a9c32a8f43",
     "scripts/site_experience.py": "02966ea1eadae9adcc9662fefabc53e1947a189426b3c8878f4f990970601296",
     "scripts/site_metadata.py": "ad7ffc49586fd2ef72defc2eabbffdb0cdc898c26271fe1d19847787b70f5d35",
     "scripts/blog_content.py": "b3d3cce83e351a877caa07d144348d21509a8c9c327b76349c087da732ae8103",
-    "scripts/share_cards.py": "a6a7c6fe3345b2f8b5664a6e761fcdb2691b253cdb26c6a4b396ddcd4b3d06fa",
+    "scripts/share_cards.py": "4326d5e6585eb7aaa9a68c5f9bba7e138c58b0e2437c2369b3a1eec1e2f48157",
     "scripts/render_share_cards.py": "7f70e1f4cae990bd167b18270b79ad707cb6ac452fe0f2c71225a76b9f6bd570",
     "scripts/validate_site.py": "11ef758657d6d83230c7f934dbb78cc3ec4aed5aa012b8d6e357d37eeb272b8d",
     "scripts/check_build.mjs": "db02262461b5e6754aaed99e8f3c44f4987f687c8eea318b1acf3340d960e2c1",
@@ -20,6 +20,7 @@
     "public/ecosystem.js": "f8fb0e7258249f8f810fa290a99d0a5a1f588a808b7d4618480bd6381ced81f2",
     "package.json": "28d652f9863eaf2b3a7ad3230a44baa9f5614c2cf6d71c46b02629d383f4fda2",
     ".gitattributes": "2caa4dc6df7d763438cba4a82465202b6cc872691b1a7f12f7756941bef01eb2",
+    "content/blog-ces-2027.json": "a6d6d5c6bf75f096fabc85c37e87b08116d1ad10e62df447a6c44e74a0e1c209",
     "content/blog-jade.json": "16affea5d482253d411cd08fc7137bd7e4b04e349c591b4d69769ed4fd4bd1b1",
     "content/blog-latest.json": "a46f285805a23bc6adf252f0f6942bf6353a15f7f89e7ed4cf35932ad864a651",
     "public/assets/hardware/p7/hero.png": "4d22cb4e6bf33b73cf2aeb73c2400df9e9b89e963a15e75f930d6c47bba9e0dc",
@@ -36,6 +37,10 @@
   },
   "outputs": {
     "public/404.html": "75314042e6c2caedd7e1bf43f86aad570e490673508d25b7db5d3d957fac1dbd",
+    "public/assets/blog/ces-2027/booth.jpg": "878edf90f7ebb3ef53d7121ed5fd6f9a16ca650e1f6accf4b0021421542e321e",
+    "public/assets/blog/ces-2027/contours.svg": "57a5c3c42d879cd4260b71fee61c16d088aca0f2882e1abf6d2753b10f0e9425",
+    "public/assets/blog/ces-2027/event.css": "299160ada8dce6ea84a9cb3826d938f29636674b1dd89408323681c50dc765bc",
+    "public/assets/blog/ces-2027/poster.png": "c162e6c4626fb4df99269d329bacfdfb8ea93adbd4d0cbaeadaad97356f0bd29",
     "public/assets/blog/jade/figures/jade-architecture.webp": "776a51c47acdfde5b03942f1a69c485f12320713c2c0724e5f78b145eaf97f13",
     "public/assets/blog/jade/figures/joint-denoising-overview.webp": "62c8dce2fab89547732d3cc32e95d8043ae49cc4927996f9f2e3b11613b54d7f",
     "public/assets/blog/jade/figures/real-robot-results.webp": "caf698b312660ff0bca75592828c8b7504634466e29d55ed3280af684bc48a6e",
@@ -109,8 +114,9 @@
     "public/assets/hardware/p7/product-silver-3.webp": "26c08cc9f1a146d68cf73fece4a8d9623cadd04f98e5eb892f2f9dfb804d63ea",
     "public/assets/hardware/p7/product-silver-with-hand.webp": "1ef18b129fa29da342d4ba5a200dc475f84a1c28e1f9867fadbe4e9c2a15e995",
     "public/assets/share/blog-agent-as-policy-robodojo.png": "478475faeb661617b97c363fffe1b69a93dfd4808bd634ede72cab80c8d1c5cb",
+    "public/assets/share/blog-ces-2027.png": "8e9aef4b29ee3f5c88595f6f25e758a4633e3700552ab634aad9e5900d1ca154",
     "public/assets/share/blog-jade-joint-action-denoising.png": "1883adf7af5cd780a348ee4e5d0701fb118a913fdffce22292be619d0dfcb6c1",
-    "public/assets/share/blogs.png": "575262b8cb45dd70e1cbacbe7371b4d62a278003a5e70ab1afe91f708887cb69",
+    "public/assets/share/blogs.png": "7a550195d208c97735e713afd7a3a6e1bf99d4235d893f0d0f283276d8248b22",
     "public/assets/share/home.png": "1c07e4523e54545e4fdc9ac0ecf7b6dad091b03cc6e18639eb7b99d602321f7f",
     "public/assets/share/l20.png": "159dbc3c1a2e47bd63b80fceb9b6c0b409a900788fbb515bfcf4aa82d97283ed",
     "public/assets/share/l30.png": "5bb2808839ca73310a3a9444da635b93812175f85033c71e7105ad6fae2f209e",
@@ -122,10 +128,11 @@
     "public/assets/share/realbrain.png": "d267a8bf7e8a67fe4a8c58df24abbac73dd4cca2bd63da101b2c8d068274c21f",
     "public/assets/share/realstudio.png": "d21341b9d87eaa223cb3a9e9450fd3f30334b918a05c9a8cec31ab0908a7cf2d",
     "public/blogs/agent-as-policy-robodojo/index.html": "7606b46658e657435bb4c09b8a485666e753f7345b561c5a77aac0372aa18e4d",
-    "public/blogs/index.html": "83c21bd75edcd5e88a8c088ef0b8108e9494716c8c91ac7b4c8396f6d64100c4",
+    "public/blogs/ces-2027/index.html": "4feb6ec573252fd9111bc3b5cef2d0ff9f2eba4feeeb8514331c0e87d9ae385d",
+    "public/blogs/index.html": "f9a377bccee30d20e2dafa0a08534ce553cd1ecd2ae2cb281d444f1d639ea976",
     "public/blogs/jade-joint-action-denoising/index.html": "488d38fc40632b5ce7be1bfb1f7cf9f3f5c88298571e8cf6e8a7c22d5696f5de",
     "public/favicon.ico": "e90b71f950dae61c43dc89bd9515b1f08db52819b8fa43a64c3b5b689a36247a",
-    "public/index.html": "a51218e38e17bba0e45db8d0250c29d52be12b602cbdc6ff690fec3877676255",
+    "public/index.html": "44fce8b0f38d09eedeaa3fa0c3b8019c82d619cac4094565601509ecfa33494a",
     "public/products/index.html": "36c9cad7667e2a3c4062044ed9b720ca3aaeab5944ceb75e5d206dc5b169504c",
     "public/products/l20/index.html": "f402d11ca3ddf509a8b0c42a8684d6fa391abddecde8d21ee1832e540454ef15",
     "public/products/l30/index.html": "bde01333042e2c7d6e51e850ab01f17489e22f5fe96e27d67046217551bd0d7a",
@@ -137,6 +144,6 @@
     "public/products/realstudio/index.html": "8b7bf8b0599dc06683a4fb3be885834332bc0ac982007cb24ce6080adfa8bb86",
     "public/robots.txt": "7fa068f9aa772226d1da781fb6fe98008caeae5c7f2a3b41ba563feff5dd91dc",
     "public/site.webmanifest": "23cb901939c914116715b9ccf612b85165d9b026cec6b985d4a5bc274d95b2ab",
-    "public/sitemap.xml": "36f9804cd77c1a84b4eebbe9d0accc1fcd24cf823194d53ec1e5c2fb70bacbcd"
+    "public/sitemap.xml": "f586b44a2bf2a022a1db0faea5be7a9dff345731d39a7e97f662e840bc5a822c"
   }
 }

@@ -1,0 +1,171 @@
+/* CES 2027 — the homepage uses the booth artwork. The original poster is linked at full resolution. */
+.ces-home {
+  container: ces / inline-size;
+  padding-top: 24px;
+}
+.ces-banner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 22px;
+  display: grid;
+  grid-template-columns: 43% minmax(0, 1fr) 21%;
+  align-items: center;
+  background: radial-gradient(ellipse at top left, #304d8b 0, transparent 62%), #19294e;
+  box-shadow: 0 12px 32px -20px #132b604d;
+  color: white;
+  line-height: 1.45;
+}
+.ces-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: linear-gradient(#aac8ff10 1px, transparent 1px), linear-gradient(90deg,#aac8ff10 1px, transparent 1px);
+  background-size: 34px 34px;
+}
+.ces-intro { padding: 27px 0 27px 3.2cqw; }
+.ces-title {
+  font: 500 clamp(28px, 3.15cqw, 42px)/1.1 "Space Grotesk", sans-serif;
+  letter-spacing: -.045em;
+}
+.ces-title strong { font-weight: 600; color: #bad6ff; white-space: nowrap; }
+.ces-facts { margin-top: 13px; font-size: clamp(14px, 1.3cqw, 17px); color: #deebff; }
+.ces-facts span { display: block; }
+.ces-facts span + span { margin-top: 3px; font-weight: 600; color: white; }
+.ces-booth {
+  position: absolute;
+  z-index: -1;
+  width: 44%;
+  left: 36%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 77%;
+  mask-image: linear-gradient(90deg,transparent,#000 20%,#000 82%,transparent);
+}
+.ces-actions { grid-column: 3; display: flex; flex-direction: column; align-items: center; gap: 14px; font-size: 14px; }
+.ces-details, .ces-meet {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 13px 21px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  border-radius: 12px;
+  background: white;
+  color: #1c3565;
+  text-decoration: none;
+  transition: background .2s;
+}
+.ces-details::after { content:""; position:absolute; inset:0; }
+.ces-details span { font-size: 20px; line-height: 1; }
+.ces-details:hover { background: #e4efff; }
+.ces-poster-link { position: relative; color: #e4efff; padding: 2px 6px; }
+.ces-poster-link:hover, .ces-poster:hover span, .ces-contact a + a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.ces-actions a:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+@container ces (max-width: 855px) {
+  .ces-banner { grid-template-columns: 1fr 45%; }
+  .ces-intro { padding: 24px 0 0 26px; }
+  .ces-booth { left: auto; right: 0; width: 52%; mask-image: linear-gradient(90deg, transparent, black 30%); }
+  .ces-actions { grid-column: 1; flex-direction: row; padding: 17px 0 24px 26px; }
+  .ces-details { font-size: 13px; padding: 10px 15px; gap: 10px; }
+  .ces-poster-link { font-size: 13px; }
+}
+@container ces (max-width: 575px) {
+  .ces-banner { display: flex; flex-direction: column; align-items: stretch; border-radius: 18px; }
+  .ces-title { font-size: clamp(22px,7cqw,30px); }
+  .ces-intro { padding: 20px 20px 0; }
+  .ces-facts { font-size: 13px; margin-top: 8px; }
+  .ces-booth {
+    position: relative; order: 1; width: 100%; height: clamp(112px,35cqw,170px);
+    object-position: center 79%; mask-image: linear-gradient(transparent,black 30%);
+  }
+  .ces-actions { padding: 14px 20px 0; gap: 10px; }
+  .ces-details { padding: 10px 12px; }
+  .ces-poster-link { padding: 8px 4px; }
+}
+.ces-article {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(290px, 32%);
+  align-items: start;
+  gap: clamp(36px,6.5vw,96px);
+  max-width: 1110px;
+  margin: 12px auto 88px;
+  color: #202f4b;
+}
+.ces-copy { container: ces-copy / inline-size; min-width: 0; padding-top: 10px; }
+.ces-meta { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px; }
+.ces-meta a { display: none; font-size: 13px; font-weight: 500; color: #214d95; text-decoration: underline; text-underline-offset: 3px; }
+.ces-byline { display: flex; align-items: center; color: #425a7e; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.ces-byline::before { content: ""; width: 26px; height: 2px; margin-right: 12px; background: #2c5ce3; }
+.ces-copy h1 {
+  font: 500 clamp(29px, 11.1cqw, 72px)/1.02 "Space Grotesk", sans-serif;
+  letter-spacing: -.055em;
+  margin: 18px 0 26px;
+  color: #2052cd;
+  text-wrap: balance;
+}
+.ces-copy h1::first-line { color: #13274b; }
+.ces-location {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 18px 23px;
+  border-radius: 16px;
+  background: linear-gradient(105deg, #f9fbff 0%, #edf4ff 58%, #dbe8ff);
+  box-shadow: inset 0 0 0 1px #3162be24;
+  color: #405573;
+  font-size: clamp(13px, 2.4cqw, 15px);
+  line-height: 1.55;
+}
+.ces-location::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 auto;
+  width: min(46%, 310px);
+  background: url("./contours.svg") right center / 100% 100% no-repeat;
+  mask-image: linear-gradient(90deg, transparent, #000 42%);
+}
+.ces-location strong { display: block; color: #183e91; font: 600 clamp(20px, 4.4cqw, 26px)/1.25 "Space Grotesk",sans-serif; letter-spacing: -.03em; margin-bottom: 5px; }
+.ces-location span + span::before { content: " · "; white-space: pre; }
+@container ces-copy (max-width: 540px) {
+  .ces-location { padding: 16px 18px; }
+  .ces-location span { display: block; }
+  .ces-location span + span::before { content: none; }
+  .ces-location::before { width: 48%; mask-image: linear-gradient(90deg, transparent 10%, #000 76%); }
+}
+@container ces-copy (max-width: 365px) {
+  .ces-location::before { width: calc(100% - 226px); opacity: .6; }
+  .ces-byline::before { display: none; }
+}
+@container ces-copy (max-width: 300px) {
+  .ces-location::before { display: none; }
+  .ces-copy .ces-byline { font-size: 10px; letter-spacing: .025em; }
+  .ces-copy .ces-meta a { font-size: 12px; }
+}
+.ces-story { margin: 30px 0; color: #3b4d68; font-size: 17px; line-height: 1.68; text-wrap: pretty; }
+.ces-story p { margin: 0; }
+.ces-story p + p { margin-top: 1em; }
+.ces-contact { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 21px; font-size: 14px; color: #234379; }
+.ces-meet { background: #1d49b8; color: white; }
+.ces-meet:hover { background: #163781; }
+.ces-contact a:focus-visible, .ces-poster:focus-visible { outline: 2px solid #2052cd; outline-offset: 5px; }
+.ces-poster { justify-self: center; text-align: center; font-size: 13px; color: #3f567d; max-width: 380px; }
+.ces-poster img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 24px 55px -30px #132d68a6; }
+.ces-poster span { display: block; margin-top: 14px; }
+@media (min-width: 801px) {
+  .ces-poster { position: sticky; top: 100px; width: min(100%, max(235px, calc((100svh - 150px) * .4787))); }
+}
+@media (max-width: 800px) {
+  .ces-meta a { display: inline; }
+  .ces-byline { font-size: 11px; letter-spacing: .055em; }
+  .ces-article { grid-template-columns: minmax(0,1fr); max-width: 600px; margin: 4px auto 56px; }
+  .ces-copy { padding-top: 0; }
+  .ces-story { font-size: 16px; margin: 22px 0; }
+  .ces-copy h1 { margin: 15px 0 21px; font-size: clamp(29px, 12cqw, 56px); }
+  .ces-contact { font-size: 13px; gap: 12px 16px; }
+  .ces-meet { padding: 12px 17px; }
+}

@@ -27,7 +27,7 @@ def card_data():
     for post in posts:
         title=post.get('shareTitle','Agent as Policy\non RoboDojo' if post['slug']=='agent-as-policy-robodojo' else post['title'])
         summary=post.get('shareSummary','42 Tasks.\nOne General-Purpose Agent.' if post['slug']=='agent-as-policy-robodojo' else post['excerpt'])
-        data.append(dict(key='blog-'+post['slug'],path='/blogs/'+post['slug']+'/',title=title,eyebrow='Research / '+post['dateLabel'],summary=summary,kind='blog',image=post.get('shareImage',post['hero']),alt=post['title']+' by '+post['author']+'.'))
+        data.append(dict(key='blog-'+post['slug'],path='/blogs/'+post['slug']+'/',title=title,eyebrow=post.get('category','Research')+' / '+post['dateLabel'],summary=summary,kind='blog',image=post.get('shareImage',post['hero']),alt=post['title']+' by '+post['author']+'.'))
     return data
 
 def ecosystem_art():
