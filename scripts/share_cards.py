@@ -2,7 +2,7 @@
 from pathlib import Path
 from html import escape
 import json
-from site_experience import product_visual
+from site_experience import HOME_TITLE_LINES, product_visual
 from blog_content import load_blogs
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -12,7 +12,7 @@ def card_data():
     posts=load_blogs()
     blog=posts[0]
     data=[
-        dict(key='home',path='/',title='Intelligence.\nMade physical.',eyebrow='The total solution',summary='AI models, software, and robotics.\nOne connected product ecosystem.',kind='ecosystem',alt='Realworld Labs: RealBrain, RealStudio, RealHand, RealArm, and RealBot in one product ecosystem.'),
+        dict(key='home',path='/',title='\n'.join(HOME_TITLE_LINES),eyebrow='The total solution',summary='AI models, software, and robotics.\nOne connected product ecosystem.',kind='ecosystem',alt='Realworld Labs: RealBrain, RealStudio, RealHand, RealArm, and RealBot in one product ecosystem.'),
         dict(key='products',path='/products/',title='One ecosystem.\nFive product families.',eyebrow='Our products',summary='Explore RealHand, RealArm, RealStudio,\nRealBot, and RealBrain.',kind='ecosystem',alt='The five Realworld Labs product families, from AI models and software to robotic hardware.')
     ]
     for p in hardware:
@@ -40,6 +40,7 @@ def render_document(card, origin):
     title='<br>'.join(escape(line) for line in card['title'].split('\n'))
     summary='<br>'.join(escape(line) for line in card['summary'].split('\n'))
     kind=card['kind']
+    tagline = ' '.join(HOME_TITLE_LINES) if card['key']=='home' else 'Intelligence. Made physical.'
     if kind=='ecosystem':
         artwork=ecosystem_art()
     elif kind in ['realstudio','realbot','realbrain']:
@@ -72,7 +73,7 @@ body{background:#edf1f7;color:#29364b;font-family:Inter,sans-serif}
 .share-products .share-copy h1{font-size:57px}
 .share-blog .share-copy h1{font-size:62px}
 .studio-signal{animation:none!important}
-</style></head><body><main class="share-frame share-'''+escape(card['key'])+(' share-product' if kind=='hardware' else '')+'''"><header class="share-header"><img src="/assets/brand/realworld-labs.png" alt="Realworld Labs"><span>INTELLIGENCE. MADE PHYSICAL.</span></header><div class="share-body"><div class="share-copy"><p class="share-eyebrow">'''+escape(card['eyebrow'])+'''</p>'''+status+'''<h1>'''+title+'''</h1><p class="share-summary">'''+summary+'''</p></div><div class="share-art">'''+artwork+'''</div></div><footer class="share-footer"><span>RealHand · RealArm · RealStudio · RealBot · RealBrain</span><span>realworldlabs.com</span></footer></main></body></html>'''
+</style></head><body><main class="share-frame share-'''+escape(card['key'])+(' share-product' if kind=='hardware' else '')+'''"><header class="share-header"><img src="/assets/brand/realworld-labs.png" alt="Realworld Labs"><span>'''+escape(tagline.upper())+'''</span></header><div class="share-body"><div class="share-copy"><p class="share-eyebrow">'''+escape(card['eyebrow'])+'''</p>'''+status+'''<h1>'''+title+'''</h1><p class="share-summary">'''+summary+'''</p></div><div class="share-art">'''+artwork+'''</div></div><footer class="share-footer"><span>RealHand · RealArm · RealStudio · RealBot · RealBrain</span><span>realworldlabs.com</span></footer></main></body></html>'''
 
 def icon_svg():
     import xml.etree.ElementTree as ET

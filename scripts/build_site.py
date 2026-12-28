@@ -3,7 +3,7 @@ from pathlib import Path
 from html import escape
 import json
 import re
-from site_experience import ecosystem_section, product_visual, upcoming_content
+from site_experience import HOME_TITLE_LINES, ecosystem_section, product_visual, upcoming_content
 from site_metadata import prepare_assets, asset_url, resource_url, page_head, write_discovery, record_build_state
 from validate_site import validate
 from blog_content import load_blogs
@@ -133,7 +133,7 @@ def home(posts):
   <div class="about-approach"><article><p class="about-index">01 / Physical interaction</p><h3>Start with the real world.</h3><p>RealHand dexterous hands and the RealArm P7 provide the hardware for manipulation, motion, and interaction with the world.</p></article><article><p class="about-index">02 / Connected development</p><h3>Bring the workflow together.</h3><p>RealStudio brings Control, Collect, Train, and Deploy into one platform, supporting a connected workflow from robot operation to on-site deployment.</p></article><article><p class="about-index">03 / What comes next</p><h3>Build toward a fuller ecosystem.</h3><p>Our roadmap includes RealBot humanoid and quadruped robots and RealBrain, our AI model. Both product families are coming soon.</p></article></div>
 </section>
 <section class="section-space container home-blog"><div class="section-heading"><div><p class="eyebrow">From the blog</p><h2>Ideas in motion.</h2></div><a class="text-link" href="/blogs/">All stories</a></div>'''+ '<div class="home-blog-cards">'+''.join(blog_card(post, True) for post in stories[:2])+ '</div></section>'+contact(identifier='contact')
-    write('index.html', page('Intelligence. Made physical.', 'Dexterous hands, P7 robotic arms, RealStudio software, RealBot humanoid and quadruped robots, and the RealBrain AI model. Explore the Realworld Labs ecosystem.', body, extra=styles+f'<script src="{asset_url("/ecosystem.js")}" defer></script>'))
+    write('index.html', page(' '.join(HOME_TITLE_LINES), 'Dexterous hands, P7 robotic arms, RealStudio software, RealBot humanoid and quadruped robots, and the RealBrain AI model. Explore the Realworld Labs ecosystem.', body, extra=styles+f'<script src="{asset_url("/ecosystem.js")}" defer></script>'))
 
 def products_index(hardware):
     hands = [p for p in hardware if p['slug']!='p7']
