@@ -225,6 +225,10 @@ def main():
     hardware=read_json('hardware.json')
     if isinstance(hardware,dict):hardware=hardware.get('products',list(hardware.values()))
     posts=load_blogs()
+    for post in posts:
+        if post.get('event'):
+            post['hero']=resource_url(post['hero'])
+            post['cardImage']=resource_url(post['cardImage'])
     studio=read_json('realstudio.json')
     assert len(hardware)==5 and {p['slug'] for p in hardware}=={'l6','o6','l20','l30','p7'}
     home(posts);products_index(hardware)

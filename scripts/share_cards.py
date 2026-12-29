@@ -40,7 +40,7 @@ def render_document(card, origin):
     title='<br>'.join(escape(line) for line in card['title'].split('\n'))
     summary='<br>'.join(escape(line) for line in card['summary'].split('\n'))
     kind=card['kind']
-    tagline = ' '.join(HOME_TITLE_LINES) if card['key']=='home' else 'Intelligence. Made physical.'
+    tagline = ' '.join(HOME_TITLE_LINES)
     if kind=='ecosystem':
         artwork=ecosystem_art()
     elif kind in ['realstudio','realbot','realbrain']:
